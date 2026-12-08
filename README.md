@@ -1,7 +1,6 @@
 ### Hi, I'm Özgür 👋
 
-I build open-source libraries for Node.js and .NET: XML tooling, a standards-based DOM, and WinForms controls.
-
+I build open-source libraries for Node.js and .NET.
 <p>
   <img height="165" alt="GitHub stats" src="./profile/stats.svg" />
   <img height="165" alt="Top languages" src="./profile/top-langs.svg" />
